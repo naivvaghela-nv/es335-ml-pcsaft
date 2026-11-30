@@ -4,6 +4,11 @@
 
 [**Interactive research website**](https://naivvaghela-nv.github.io/es335-ml-pcsaft/) · [**GitHub source repository**](https://github.com/naivvaghela-nv/es335-ml-pcsaft)
 
+## Project documentation
+
+- [Phase I Technical Report](PHASE_1_TECHNICAL_REPORT.md) — Complete project history, scientific foundations, methodology, experiments, results, limitations, and preparation for Phase II.
+- [Reproducibility Guide](REPRODUCIBILITY.md) — Environment setup and independent verification of the scientific results.
+
 ## Overview
 
 This project studies a structure-to-thermodynamics pipeline for pure hydrocarbons:
